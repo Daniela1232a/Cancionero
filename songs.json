@@ -37,7 +37,7 @@
     "artist": "",
     "key": "Gm",
     "transpose": 0,
-    "content": "En el prin[Gm]cipio el Espíritu de D[D]ios\nSe movía sobre las [Gm] aguas\nEn el principio el Espíritu de D[D]ios\nSe movía sobre las [Gm] aguas\n\nPero a[Cm]hora se está mo[Gm]viendo\nDentro [D]de mi cora[Gm]zón\nPero a[Cm]hora se está mo[Gm]viendo\nDentro [D]de mi cora[Gm]zón\n\n"
+    "content": "En el prin[Gm]cipio el Espíritu de D[D]ios\nSe movía sobre las [Gm] aguas\nEn el principio el Espíritu de D[D]ios\nSe movía sobre las [Gm] aguas\n\nPero a[Cm]hora se está mo[Gm]viendo\nDentro [D]de mi cora[Gm]zón\nPero a[Cm]hora se está mo[Gm]viendo\nDentro [D]de mi cora[Gm]zón"
   },
   {
     "id": "song-1795625672438",
@@ -285,7 +285,7 @@
     "artist": "",
     "key": "Bm",
     "transpose": -2,
-    "content": "Intro  [Bm]////   [Em]//    [F#]//\n//[Bm]Padre oh cuanto cuanto te [D]amo, [A]padre oh cuanto te a[Bm]doro//\n//Sin [D]ti no se lo que ha[A]ría, sin [G]ti. [A]   yo me mori[Bm]ría//\n//[Bm]Eres palabra de [D]vida, [A]eres la luz de mi v[Bm]ida//\n//Sin [D]ti no se lo que ha[A]ría, sin [G]ti. [A]   yo me mori[Bm]ría//"
+    "content": "Intro  [Bm]////   [Em]//    [F#]//\n//[Bm]Padre oh cuanto cuanto te [D]amo,\n[A]padre oh cuanto te a[Bm]doro//\n//Sin [D]ti no se lo que ha[A]ría, sin [G]ti. [A]   yo me mori[Bm]ría//\n//[Bm]Eres palabra de [D]vida, [A]eres la luz de mi v[Bm]ida//\n//Sin [D]ti no se lo que ha[A]ría, sin [G]ti. [A]   yo me mori[Bm]ría//"
   },
   {
     "id": "song-1793825093578",
@@ -332,8 +332,8 @@
     "title": "Esta alegría no va a salir",
     "artist": "",
     "key": "C",
-    "transpose": -5,
-    "content": "Esta ale[D]gría no va a sa[A]lir, no va a salir\nEsta alegría no va a sa[D]lir, no va a salir\nEsta alegría no va a sa[G]lir\nPorque esta [A]dentro de mi cora[D]zón.\n\n// El fuego [A]cae, cae, cae\nLos males [D]salen, salen, salen\nY el cre[G]yente a[A]laba a su Se[D]ñor //"
+    "transpose": -2,
+    "content": "Esta ale[D]gría no va a sa[A]lir, no va a salir\nEsta alegría no va a sa[D]lir, no va a salir\nEsta alegría no va a sa[G]lir\nPorque esta [D]dentro de mi [A]cora[D]zón.\n\n// El fuego [A]cae, cae, cae\nLos males [D]salen, salen, salen\nY el cre[A]yente alaba a su Se[D]ñor //"
   },
   {
     "id": "song-1792604463280",
@@ -374,5 +374,13 @@
     "key": "C",
     "transpose": 0,
     "content": "[C]Tu fideli[Am]dad es [Dm]grande\n[G]tu fidelidad in[C]comparable es\n[Am]nadie como tú, ben[Dm]dito Dios\n[F]grande es [G]tu fideli[C]dad"
+  },
+  {
+    "id": "song-1795752644082",
+    "title": "Yo entro al lugar más alto",
+    "artist": "",
+    "key": "C",
+    "transpose": 0,
+    "content": "Yo [Bm]entro al lugar más [A]alto\nAtrav[G]es del cor[A]dero de D[Bm]ios   [A]\nY v[Bm]engo tan solo a ado[A]rarte\nYo [G]entro a honr[A]ar al yo s[Bm]oy\n\n//Dios te a[D]doro a [A]ti\nTe a[Em]doro a [Bm]ti//\n\n//Pues tu nombre es [G]santo\n[A]Santo D[Bm]ios//"
   }
 ]
